@@ -106,7 +106,8 @@ img{max-width:100%;display:block}a{color:inherit}
 .authority-mini strong{display:block;color:var(--gold2);font-size:1.25rem}.authority-mini span{font-size:.78rem;color:#c4d1db}
 .coach p{color:#dce6ef;font-size:1.04rem}.coach-lead{font-size:1.18rem!important;color:#fff!important;font-weight:700}
 .authority-row{display:flex;flex-wrap:wrap;gap:9px;margin:26px 0}
-.authority-row span{border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);border-radius:999px;padding:8px 12px;color:#e2eaf0;font-size:.84rem;font-weight:750}
+.authority-row a{display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);border-radius:999px;padding:8px 13px;color:#e2eaf0;font-size:.84rem;font-weight:750;text-decoration:none;transition:.2s background,.2s border-color,.2s transform}
+.authority-row a:hover{background:rgba(255,255,255,.11);border-color:rgba(226,182,59,.5);transform:translateY(-1px);color:#fff}
 
 .pre-join{background:#fff;color:var(--ink)}
 .pre-join .testimonial-card{border-left-color:var(--gold)}
